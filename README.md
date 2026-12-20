@@ -1353,3 +1353,7 @@ chore: 构建/工具链相关
 *陕北说书是国家级非物质文化遗产,请尊重传统文化和知识产权*
 
 </div>
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
